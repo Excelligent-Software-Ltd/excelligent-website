@@ -1,182 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Excelligent Software Ltd | Educational Technology Solutions</title>
-    <meta name="description" content="Building retention-focused learning solutions for schools. Introducing Cadmus Spelling - the UK's first intelligent spelling system designed for lasting mastery.">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excelligent Software | Apps that keep track of the details</title>
+  <meta name="description" content="Excelligent Software is an independent UK company making Cadmus Spelling for primary schools, Pennyglass for personal finance and Yummy Saving for the kitchen.">
+  <link rel="canonical" href="https://www.excelligent.co.uk/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Excelligent Software">
+  <meta property="og:title" content="Excelligent Software | Apps that keep track of the details">
+  <meta property="og:description" content="Excelligent Software is an independent UK company making Cadmus Spelling for primary schools, Pennyglass for personal finance and Yummy Saving for the kitchen.">
+  <meta property="og:url" content="https://www.excelligent.co.uk/">
+  <meta property="og:image" content="https://www.excelligent.co.uk/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <a href="index.html" class="logo">Excelligent Software</a>
-            </div>
-            <div class="nav-menu">
-                <a href="index.html" class="nav-link active">Home</a>
-                <a href="product.html" class="nav-link">Product</a>
-                <a href="about.html" class="nav-link">About</a>
-                <a href="demo.html" class="btn-primary">Book a Demo</a>
-            </div>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-current="page" aria-label="Excelligent Software home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Excelligent <span class="light">Software</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="product.html">Cadmus Spelling</a>
+        <a href="pennyglass.html">Pennyglass</a>
+        <a href="yummy-saving.html">Yummy Saving</a>
+        <a href="about.html">About</a>
+        <a class="pill" href="about.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Software that keeps track of the details</h1>
+          <p>Which words a pupil keeps getting wrong. Which bill went up. What needs eating by Thursday. We make apps that notice, so you don’t have to.</p>
+          <a class="button" href="#apps">See our apps</a>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Educational Technology for Lasting Learning</h1>
-                <p class="hero-subtitle">We build intelligent learning solutions that prioritise retention and mastery, not just test performance.</p>
-                <div class="hero-cta">
-                    <a href="product.html" class="btn-primary btn-large">Explore Cadmus Spelling</a>
-                    <a href="demo.html" class="btn-secondary btn-large">Book a Demo</a>
-                </div>
-            </div>
+        <div class="stage">
+          <img class="s-class" src="assets/cadmus-class.webp" width="1500" height="1112" alt="Cadmus Spelling showing a teacher how each pupil in a Year 4 class is getting on" fetchpriority="high">
+          <div class="phone" role="img" aria-label="Pennyglass design concept. December spending is £1,842, which is £214 more than November. A weekend in Bath explains £186 of it, broadband went up by £7 and groceries by £21.">
+          <div class="screen" aria-hidden="true">
+            <div class="status"><b>9:41</b><span></span></div>
+            <p class="small">December</p>
+            <p class="total">£1,842</p>
+            <p class="delta">£214 more than November</p>
+            <div class="bars"><div><i style="height:57px"></i><span>Nov</span></div><div><i class="on" style="height:64px"></i><span>Dec</span></div></div>
+            <p class="head">What changed</p>
+            <ul>
+              <li><span>Weekend in Bath<small>One-off</small></span><b>+£186</b></li>
+              <li><span>Groceries<small>4 more shops</small></span><b>+£21</b></li>
+              <li class="flag"><span>Broadband<small>Was £31, now £38</small></span><b>+£7</b></li>
+            </ul>
+            <div class="ask">Ask about your spending</div>
+          </div>
         </div>
+        </div>
+      </div>
     </section>
-
-    <!-- Intro Section -->
-    <section class="intro-section">
-        <div class="container">
-            <div class="intro-content">
-                <h2>Solving Education's Retention Challenge</h2>
-                <p class="lead">Every teacher faces the same frustration: students perform well on tests, then forget what they've learned weeks later. Traditional learning tools focus on short-term results, not long-term mastery.</p>
-                <p class="lead">At Excelligent Software, we're building a new generation of educational technology designed around one principle: <strong>true learning means retention</strong>.</p>
-            </div>
+    <div id="apps">
+      <section class="app cadmus">
+        <div class="wrap split">
+          <div>
+            <p class="for">For primary schools</p>
+            <h2>Cadmus Spelling</h2>
+            <p>Pupils hear a word, spell it, and meet it again until it sticks. Teachers see who has mastered what, and who needs a hand.</p>
+            <p class="links"><a class="button" href="product.html">About Cadmus</a> <a class="text" href="about.html#contact" data-user="info" data-subject="Cadmus Spelling demo request" data-label>Request a demo</a></p>
+          </div>
+          <figure class="shot"><img src="assets/cadmus-pupil.webp" width="1000" height="860" alt="One pupil’s words in Cadmus, sorted into difficult, mastered and in progress" loading="lazy"></figure>
         </div>
+      </section>
+      <section class="app penny">
+        <div class="wrap split flip">
+          <div>
+            <p class="for">For your money · In development</p>
+            <h2>Pennyglass</h2>
+            <p>Your bank and card transactions in one place on your iPhone, with a clear account of what changed this month and why.</p>
+            <p class="links"><a class="button" href="pennyglass.html">About Pennyglass</a></p>
+          </div>
+          <div class="cards" role="img" aria-label="Example questions someone could ask Pennyglass">
+            <p>Which subscriptions went up this year?</p>
+            <p>What did we spend on eating out in November?</p>
+            <p>Why was December more expensive?</p>
+          </div>
+        </div>
+      </section>
+      <section class="app yummy">
+        <div class="wrap split">
+          <div>
+            <p class="for">For the kitchen · On the App Store</p>
+            <h2>Yummy Saving</h2>
+            <p>Add your shopping with a photo and an expiry date. Yummy Saving reminds you while there’s still time to eat it.</p>
+            <p class="links"><a class="button" href="yummy-saving.html">About Yummy Saving</a> <a class="text" href="https://apps.apple.com/gb/app/yummy-saving/id6458586769">View on the App Store</a></p>
+          </div>
+          <div class="yum"><img src="assets/yummy-item.webp" width="353" height="730" alt="A bottle of milk and its expiry date in Yummy Saving" loading="lazy"></div>
+        </div>
+      </section>
+    </div>
+    <section class="wrap closing">
+      <h2>An independent company in High Wycombe</h2>
+      <div>
+        <p>Excelligent Software was founded in 2017. We build and support each of our apps ourselves, so when you email us about one, you reach the people who make it.</p>
+        <p class="links"><a class="text" href="about.html">About the company</a> <a class="text" href="about.html#contact" data-user="info" data-subject="" data-label>Email us</a></p>
+      </div>
     </section>
-
-    <!-- Product Highlight -->
-    <section class="product-highlight">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Introducing Our Flagship Product</span>
-                <h2>Cadmus Spelling</h2>
-                <p class="section-subtitle">The UK's first retention-focused spelling system</p>
-            </div>
-
-            <div class="product-grid">
-                <div class="product-feature">
-                    <div class="feature-icon">🧠</div>
-                    <h3>Science-Backed Learning</h3>
-                    <p>Uses proven cognitive science techniques including spaced repetition and active recall to maximise long-term retention.</p>
-                </div>
-
-                <div class="product-feature">
-                    <div class="feature-icon">🎯</div>
-                    <h3>Personalised Revision</h3>
-                    <p>Every student receives an individualised blend of new words and revision based on their unique learning pattern.</p>
-                </div>
-
-                <div class="product-feature">
-                    <div class="feature-icon">⏱️</div>
-                    <h3>Saves Teacher Time</h3>
-                    <p>Automated revision schedules mean teachers can focus on teaching, not managing endless spelling tests.</p>
-                </div>
-
-                <div class="product-feature">
-                    <div class="feature-icon">📊</div>
-                    <h3>Real Insights</h3>
-                    <p>Track true mastery, not just test scores. See which words students have genuinely retained over time.</p>
-                </div>
-
-                <div class="product-feature">
-                    <div class="feature-icon">🎓</div>
-                    <h3>Class Management</h3>
-                    <p>Assign word lists to entire classes while maintaining individualised learning paths for each student.</p>
-                </div>
-
-                <div class="product-feature">
-                    <div class="feature-icon">✅</div>
-                    <h3>Instant Feedback</h3>
-                    <p>Students receive immediate correction and guidance, reinforcing correct spelling patterns in real-time.</p>
-                </div>
-            </div>
-
-            <div class="cta-centered">
-                <a href="product.html" class="btn-primary btn-large">Learn More About Cadmus Spelling</a>
-            </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="index.html" aria-label="Excelligent Software home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Excelligent <span class="light">Software</span></a>
+          <p><a class="mail" href="about.html#contact" data-user="info" data-subject="">info [at] excelligent.co.uk</a></p>
         </div>
-    </section>
-
-    <!-- Value Proposition -->
-    <section class="value-section">
-        <div class="container">
-            <div class="value-content">
-                <h2>Built for UK Schools</h2>
-                <div class="value-grid">
-                    <div class="value-item">
-                        <h3>For School Heads</h3>
-                        <ul>
-                            <li>Demonstrable improvement in long-term retention</li>
-                            <li>Evidence-based approach aligned with cognitive science</li>
-                            <li>Efficient use of teaching time and resources</li>
-                            <li>Scalable across year groups and classes</li>
-                        </ul>
-                    </div>
-
-                    <div class="value-item">
-                        <h3>For Literacy Coordinators</h3>
-                        <ul>
-                            <li>Complements existing spelling schemes</li>
-                            <li>Detailed analytics on pupil progress</li>
-                            <li>Flexible word list customisation</li>
-                            <li>Minimal training required for staff</li>
-                        </ul>
-                    </div>
-
-                    <div class="value-item">
-                        <h3>For Teachers</h3>
-                        <ul>
-                            <li>Automated revision scheduling</li>
-                            <li>Individual student tracking at a glance</li>
-                            <li>Interactive audio-based questions</li>
-                            <li>Works seamlessly in any classroom setup</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <div>
+          <h2>Apps</h2>
+          <a href="product.html">Cadmus Spelling</a>
+          <a href="pennyglass.html">Pennyglass</a>
+          <a href="yummy-saving.html">Yummy Saving</a>
         </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container">
-            <div class="cta-content">
-                <h2>Ready to See How It Works?</h2>
-                <p>Book a personalised demo and discover how Cadmus Spelling can transform retention in your school.</p>
-                <a href="demo.html" class="btn-primary btn-large">Book a Demo</a>
-            </div>
+        <div>
+          <h2>Company</h2>
+          <a href="about.html">About</a>
+          <a href="about.html#contact">Contact</a>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-col">
-                    <h4>Excelligent Software Ltd</h4>
-                    <p>Building intelligent educational technology for lasting learning outcomes.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Product</h4>
-                    <a href="product.html">Cadmus Spelling</a>
-                    <a href="demo.html">Book a Demo</a>
-                </div>
-                <div class="footer-col">
-                    <h4>Company</h4>
-                    <a href="about.html">About Us</a>
-                    <a href="demo.html">Contact</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Excelligent Software Ltd. All rights reserved.</p>
-            </div>
+        <div>
+          <h2>Privacy</h2>
+          <a href="pennyglass-privacy.html">Pennyglass privacy policy</a>
+          <a href="https://sites.google.com/view/ymmy-saving/home">Yummy Saving privacy policy</a>
         </div>
-    </footer>
-
-    <script src="script.js"></script>
+      </div>
+      <p class="legal">© 2026 Excelligent Software Ltd. Registered in England and Wales, company number 10774954. Registered office: 41 Kingswood Park, High Wycombe, HP13 6GR.</p>
+    </div>
+  </footer>
 </body>
 </html>
